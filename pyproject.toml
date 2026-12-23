@@ -52,7 +52,7 @@ dependencies = [
     "numpy>=1.24",
     "scipy>=1.10",
     "networkx>=3.0",
-    "certifi>=2024.0",
+    "certifi>=2026.10.18",
 ]
 
 [project.scripts]
@@ -68,7 +68,7 @@ dev = [
     "mypy",
     "scipy>=1.10",
     "networkx>=3.0",
-    "certifi>=2024.0",
+    "certifi>=2026.10.18",
     "pyyaml>=6.0",
     "pillow>=10.0",
     "python-dotenv>=1.0",
